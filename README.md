@@ -55,3 +55,5 @@ To run this project locally:
 
 5. Presented by:
    [Isaac Nyarko](https://github.com/nyarko-i)
+
+---
