@@ -53,6 +53,7 @@ To run this project locally:
 
 ---
 
-5. Presented by:
+5. 👨‍💻Author:
    [Isaac Nyarko](https://github.com/nyarko-i)
 
+---
